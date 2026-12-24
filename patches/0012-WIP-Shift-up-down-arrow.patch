@@ -1,4 +1,4 @@
-From 64b223aeffd5eae3cf8bf61a7e52811f59154201 Mon Sep 17 00:00:00 2001
+From a9aaf42566da6d0e448e164085a477a73f50ddcb Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Sun, 22 Nov 2020 15:54:55 +0100
 Subject: [PATCH 12/19] WIP Shift-up-down arrow
@@ -66,5 +66,5 @@ index d2cbba2bff..e88e5936af 100755
  unset i
  
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

@@ -1,4 +1,4 @@
-From 8ae25b8743c74cfdfb357896f7b0ad7719d6fee6 Mon Sep 17 00:00:00 2001
+From b46da477e3e138a816318727bae5b0b1bf681e1b Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Wed, 18 Nov 2020 21:42:54 +0100
 Subject: [PATCH 09/19] git-gui: stage or unstage files with double-click or
@@ -32,5 +32,5 @@ index 3874342832..3b48a3ae0a 100755
  	bind $i <Shift-Button-1> { add_range_to_selection %W %x %y; break }
  	bind $i <Key-Up>         { toggle_or_diff up %W; break }
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

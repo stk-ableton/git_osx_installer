@@ -1,4 +1,4 @@
-From 97365e84835e6b57820cb01c7c89f38065c8f35b Mon Sep 17 00:00:00 2001
+From a83a6371c5db32238f915c3a0381643b99798d3c Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Tue, 5 Nov 2024 14:16:31 +0100
 Subject: [PATCH 16/19] gitk: bring window to front on launch
@@ -26,5 +26,5 @@ index bd1f8ea4e5..818d996362 100755
  setttkstyle
  set_gui_colors
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

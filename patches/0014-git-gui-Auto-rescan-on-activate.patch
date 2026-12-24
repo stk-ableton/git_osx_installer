@@ -1,4 +1,4 @@
-From 8beb4e8c7012c4402916763b795ebeb3a6e12235 Mon Sep 17 00:00:00 2001
+From 1cf266d8d3d88e4b5faf9efdc607474763cc0bb5 Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Tue, 3 Nov 2020 17:16:31 +0100
 Subject: [PATCH 14/19] git-gui: Auto-rescan on activate
@@ -51,5 +51,5 @@ index 43f79ff812..361d617b4f 100644
  		{b gui.pruneduringfetch {mc "Prune Tracking Branches During Fetch"}}
  		{b gui.matchtrackingbranch {mc "Match Tracking Branches"}}
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

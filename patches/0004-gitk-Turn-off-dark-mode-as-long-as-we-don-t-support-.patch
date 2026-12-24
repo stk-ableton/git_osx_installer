@@ -1,4 +1,4 @@
-From 17d7ba177c9cd4ae6e10a7b07a14008df21ec650 Mon Sep 17 00:00:00 2001
+From e9f3bc9c13ea77b92b1febea683a9163fb26f6cd Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Fri, 8 Jan 2021 15:28:19 +0100
 Subject: [PATCH 04/19] gitk: Turn off dark mode as long as we don't support it
@@ -21,5 +21,5 @@ index d88040b508..3dd7e451e4 100644
  </dict>
  </plist>
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

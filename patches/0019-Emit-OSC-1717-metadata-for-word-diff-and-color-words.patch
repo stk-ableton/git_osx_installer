@@ -1,4 +1,4 @@
-From 4bc76534068ec2c12aa4ec1432c99ceb02067cab Mon Sep 17 00:00:00 2001
+From d3724e85b7ee07ab017694f26ebd9d9385bcde27 Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Tue, 4 Aug 2026 12:23:42 +0200
 Subject: [PATCH 19/19] Emit OSC-1717 metadata for --word-diff and
@@ -23,22 +23,22 @@ Subject: [PATCH 19/19] Emit OSC-1717 metadata for --word-diff and
  create mode 100755 t/t4075-diff-line-metadata.sh
 
 diff --git a/Documentation/Makefile b/Documentation/Makefile
-index d348b8f966..d9991fb338 100644
+index 3bcab9d051..f1a1e00ab0 100644
 --- a/Documentation/Makefile
 +++ b/Documentation/Makefile
-@@ -122,6 +122,7 @@ TECH_DOCS += technical/bitmap-format
- TECH_DOCS += technical/build-systems
+@@ -125,6 +125,7 @@ TECH_DOCS += technical/build-systems
  TECH_DOCS += technical/bundle-uri
  TECH_DOCS += technical/commit-graph
+ TECH_DOCS += technical/connectivity-check
 +TECH_DOCS += technical/diff-line-metadata
  TECH_DOCS += technical/directory-rename-detection
  TECH_DOCS += technical/hash-function-transition
  TECH_DOCS += technical/large-object-promisors
 diff --git a/Documentation/git.adoc b/Documentation/git.adoc
-index 3abb4701c3..03dd82a129 100644
+index 2a14d75aad..6add8eef88 100644
 --- a/Documentation/git.adoc
 +++ b/Documentation/git.adoc
-@@ -712,6 +712,16 @@ other
+@@ -724,6 +724,16 @@ other
  	A number controlling how many seconds to delay before showing
  	optional progress indicators. Defaults to 1.
  
@@ -230,22 +230,22 @@ index 0000000000..cb1a57a612
 +renderer that draws its own headers or its own columns has more to say
 +than we do.
 diff --git a/Documentation/technical/meson.build b/Documentation/technical/meson.build
-index 9ce11d5e48..8d70104d83 100644
+index c439a7a072..0ce0b45a6e 100644
 --- a/Documentation/technical/meson.build
 +++ b/Documentation/technical/meson.build
-@@ -11,6 +11,7 @@ articles = [
-   'build-systems.adoc',
+@@ -12,6 +12,7 @@ articles = [
    'bundle-uri.adoc',
    'commit-graph.adoc',
+   'connectivity-check.adoc',
 +  'diff-line-metadata.adoc',
    'directory-rename-detection.adoc',
    'hash-function-transition.adoc',
    'large-object-promisors.adoc',
 diff --git a/Makefile b/Makefile
-index a96be506b5..442be86e3c 100644
+index 13dd4f4f09..07605fb06e 100644
 --- a/Makefile
 +++ b/Makefile
-@@ -1144,6 +1144,7 @@ LIB_OBJS += decorate.o
+@@ -1146,6 +1146,7 @@ LIB_OBJS += decorate.o
  LIB_OBJS += delta-islands.o
  LIB_OBJS += diagnose.o
  LIB_OBJS += diff-delta.o
@@ -445,7 +445,7 @@ index 0000000000..f7cef77c27
 +
 +#endif /* DIFF_LINE_METADATA_H */
 diff --git a/diff.c b/diff.c
-index 414532d09f..289709a0c9 100644
+index 6f92c97c17..793b7b19dd 100644
 --- a/diff.c
 +++ b/diff.c
 @@ -16,6 +16,7 @@
@@ -1013,7 +1013,7 @@ index 414532d09f..289709a0c9 100644
  		return 0;
  	}
  
-@@ -6538,6 +6901,27 @@ static void diff_flush_patch(struct diff_filepair *p, struct diff_options *o)
+@@ -6531,6 +6894,27 @@ static void diff_flush_patch(struct diff_filepair *p, struct diff_options *o)
  	    (DIFF_FILE_VALID(p->two) && S_ISDIR(p->two->mode)))
  		return;
  
@@ -1041,7 +1041,7 @@ index 414532d09f..289709a0c9 100644
  	run_diff(p, o);
  }
  
-@@ -7170,6 +7554,16 @@ void diff_flush(struct diff_options *options)
+@@ -7163,6 +7547,16 @@ void diff_flush(struct diff_options *options)
  	int separator = 0;
  	int dirstat_by_line = 0;
  
@@ -1059,7 +1059,7 @@ index 414532d09f..289709a0c9 100644
  	 * Order: raw, stat, summary, patch
  	 * or:    name/name-status/checkdiff (other bits clear)
 diff --git a/diff.h b/diff.h
-index bb5cddaf34..fb208aa97a 100644
+index 2548739e83..848c3d1bf4 100644
 --- a/diff.h
 +++ b/diff.h
 @@ -8,6 +8,7 @@
@@ -1070,7 +1070,7 @@ index bb5cddaf34..fb208aa97a 100644
  
  struct oidset;
  
-@@ -355,6 +356,14 @@ struct diff_options {
+@@ -357,6 +358,14 @@ struct diff_options {
  
  	struct oidset *objfind;
  
@@ -1086,7 +1086,7 @@ index bb5cddaf34..fb208aa97a 100644
  	int found_changes;
  
 diff --git a/meson.build b/meson.build
-index 0a95d90d21..cbedb32cac 100644
+index b5ac4403c8..01ed489bcc 100644
 --- a/meson.build
 +++ b/meson.build
 @@ -353,6 +353,7 @@ libgit_sources = [
@@ -1357,5 +1357,5 @@ index 0000000000..a7705551dc
 +
 +test_done
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

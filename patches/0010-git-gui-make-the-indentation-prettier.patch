@@ -1,4 +1,4 @@
-From 22fffa3c6ae02cdd11472cc89471ec04094feaaf Mon Sep 17 00:00:00 2001
+From 8632e6b7a21792404d940c9356145f2c4831b729 Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Thu, 19 Nov 2020 19:52:54 +0100
 Subject: [PATCH 10/19] git-gui: make the indentation prettier
@@ -36,5 +36,5 @@ index 3b48a3ae0a..7d78afb39b 100755
  unset i
  
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

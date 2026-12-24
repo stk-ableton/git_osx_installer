@@ -1,4 +1,4 @@
-From 7d93c2c741b1605dc39070898e29637a9b635f3e Mon Sep 17 00:00:00 2001
+From 0b85ae4e973290d9d57bd107dbfdb1de46933125 Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Tue, 25 Sep 2012 18:38:18 +0200
 Subject: [PATCH 01/19] gitk: Add options --select-file and --select-line
@@ -133,5 +133,5 @@ index 9506739c50..a07e7408f5 100755
              set revtreeargscmd [string range $arg 10 end]
          }
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

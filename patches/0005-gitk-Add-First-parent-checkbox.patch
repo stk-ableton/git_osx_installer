@@ -1,4 +1,4 @@
-From 9ef7ade26f02ad50534cbcdcf89596ce6b33de20 Mon Sep 17 00:00:00 2001
+From 884dbd37aaeb54a7ec1d96840b6f415bfc9f225c Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Mon, 8 Nov 2010 10:35:34 +0100
 Subject: [PATCH 05/19] gitk: Add "First parent" checkbox
@@ -99,5 +99,5 @@ index ede2cb5b2e..bd1f8ea4e5 100755
  
  set headbgcolor "#00ff00"
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

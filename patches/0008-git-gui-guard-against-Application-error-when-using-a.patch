@@ -1,4 +1,4 @@
-From c189ddb373e3111396924d3d458e92aa16b9720b Mon Sep 17 00:00:00 2001
+From 251350f9834f84cfd72b35de2c22165d9852c8de Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Wed, 18 Nov 2020 21:37:10 +0100
 Subject: [PATCH 08/19] git-gui: guard against "Application error" when using
@@ -33,5 +33,5 @@ index 7aab65ac1c..3874342832 100755
  		if {$mode eq "toggle"} {
  			set col 0; set y 2
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

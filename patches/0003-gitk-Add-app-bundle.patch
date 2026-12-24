@@ -1,4 +1,4 @@
-From 21e05fc9f5c19d873722caea99aeb433a8278210 Mon Sep 17 00:00:00 2001
+From 7d5815f5e621b075fd9f09ac1590892fbc7c3604 Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Sun, 2 Jun 2013 08:52:14 +0200
 Subject: [PATCH 03/19] gitk: Add app bundle
@@ -2644,5 +2644,5 @@ literal 0
 HcmV?d00001
 
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

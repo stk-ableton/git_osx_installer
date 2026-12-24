@@ -1,4 +1,4 @@
-From 8c729ff804feb9bd95005a40c3be6c0f6eac188f Mon Sep 17 00:00:00 2001
+From a38e1265b498922d940fe9b7a2a1ffa00ee2d71e Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Mon, 12 Oct 2020 17:10:02 +0200
 Subject: [PATCH 02/19] git-gui/gitk: Delete the code to set an icon
@@ -82,5 +82,5 @@ index a07e7408f5..ede2cb5b2e 100755
  # wait for the window to become visible
  if {![winfo viewable .]} {tkwait visibility .}
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

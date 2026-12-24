@@ -1,4 +1,4 @@
-From 3f0237c28b01c7d1ecec07131ac6ba8a9a06e4a1 Mon Sep 17 00:00:00 2001
+From d8e49be7deb35351f8dd79fac4d67092647dc306 Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Thu, 19 Nov 2020 08:47:12 +0100
 Subject: [PATCH 11/19] git-gui: make the keyboard shortcuts for focusing views
@@ -39,5 +39,5 @@ index 7d78afb39b..d2cbba2bff 100755
  set file_lists_last_clicked($ui_index) {}
  set file_lists_last_clicked($ui_workdir) {}
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

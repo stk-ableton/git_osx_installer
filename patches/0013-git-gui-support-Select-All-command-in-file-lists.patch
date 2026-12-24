@@ -1,4 +1,4 @@
-From 0ce35da7df402ac4068797ee9faa5ecfae0f260d Mon Sep 17 00:00:00 2001
+From 905a73f317a23a9e452b1f4206ee4bdbd0d4f3af Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Sun, 22 Nov 2020 20:32:38 +0100
 Subject: [PATCH 13/19] git-gui: support "Select All" command in file lists
@@ -57,5 +57,5 @@ index e88e5936af..a9846fc468 100755
  unset i
  
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

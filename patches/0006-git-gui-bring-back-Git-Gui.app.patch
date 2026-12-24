@@ -1,4 +1,4 @@
-From 0cff26f835ec19bc1e5e46643734bc3222bfa13d Mon Sep 17 00:00:00 2001
+From 48159f8cf9ab15a1bc52311c6d9ac5e84c3dc280 Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Tue, 2 Sep 2025 12:08:47 +0200
 Subject: [PATCH 06/19] git-gui: bring back Git Gui.app
@@ -489,5 +489,5 @@ index a8119aa29f..90c2f75ef9 100644
  
  foreach script : [ 'git-gui--askpass', 'git-gui--askyesno' ]
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

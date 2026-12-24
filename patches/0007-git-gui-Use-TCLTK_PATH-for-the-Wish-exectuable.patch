@@ -1,4 +1,4 @@
-From 0ca771ece1602cea12b7763fb0ceff082d986883 Mon Sep 17 00:00:00 2001
+From 6e8ce8523b32a0d84b731110f3c8b10f1ff778b2 Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Mon, 12 Oct 2020 17:13:51 +0200
 Subject: [PATCH 07/19] git-gui: Use TCLTK_PATH for the Wish exectuable
@@ -58,5 +58,5 @@ index 0304937f41..5a569b9dda 100755
  	EOF
  ) >"$OUTPUT+"
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

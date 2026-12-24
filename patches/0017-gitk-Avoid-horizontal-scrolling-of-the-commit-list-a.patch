@@ -1,4 +1,4 @@
-From 4b95d9cf9d676d349304572989897eb1add3bbea Mon Sep 17 00:00:00 2001
+From eb959af0d7efeb526998dd93918666533ceaa3de Mon Sep 17 00:00:00 2001
 From: Stefan Haller <stefan@haller-berlin.de>
 Date: Tue, 2 Sep 2025 13:25:36 +0200
 Subject: [PATCH 17/19] gitk: Avoid horizontal scrolling of the commit list and
@@ -33,5 +33,5 @@ index 818d996362..5c2cc5ff65 100755
          }
      }
 -- 
-2.55.0.516.gfe69728ecb
+2.98.0.rc1.20.ge4a60b4cf1
 

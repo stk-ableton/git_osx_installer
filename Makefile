@@ -40,6 +40,11 @@ ARCH_CODE := arm64
 CFLAGS := $(TARGET_FLAGS) -arch $(ARCH_CODE)
 LDFLAGS := $(TARGET_FLAGS) -arch $(ARCH_CODE)
 
+# The certificate to sign git's binaries with; they are not signed if this is
+# empty. The binaries in tcl-tk are never signed: codesign rejects some of them,
+# because Tcl appends a zip file with its script library to them.
+CODESIGN_IDENTITY :=
+
 BAK_FOLDER := $(shell date +%s)
 PREFIX := /usr/local
 GIT_PREFIX := $(PREFIX)/git
@@ -158,6 +163,7 @@ $(BUILD_DIR)/git-$(VERSION)/osx-installed-man: build/git-manpages-$(VERSION).tar
 	touch $@
 
 $(BUILD_DIR)/git-$(VERSION)/osx-installed: $(BUILD_DIR)/git-$(VERSION)/osx-installed-bin $(BUILD_DIR)/git-$(VERSION)/osx-installed-man $(BUILD_DIR)/git-$(VERSION)/osx-installed-assets $(BUILD_DIR)/git-$(VERSION)/osx-installed-subtree
+	[ -z "$(CODESIGN_IDENTITY)" ] || ./sign_binaries.sh "$(CODESIGN_IDENTITY)" $(DESTDIR)$(GIT_PREFIX)/bin $(DESTDIR)$(GIT_PREFIX)/libexec
 	$(SUDO) chown -R root:wheel $(DESTDIR)$(GIT_PREFIX)
 	find $(DESTDIR)$(GIT_PREFIX) -type d -exec chmod ugo+rx {} \;
 	find $(DESTDIR)$(GIT_PREFIX) -type f -exec chmod ugo+r {} \;

@@ -14,6 +14,6 @@ function current-git-version() {
 }
 
 function do-make() {
-  make OSX_VERSION=${OSX_VERSION:-10.13} VERSION=${GIT_VERSION:-$(current-git-version)} "${@}"
+  make OSX_VERSION=${OSX_VERSION:-10.13} VERSION=${GIT_VERSION:-$(current-git-version)} CODESIGN_IDENTITY="${CODESIGN_IDENTITY-Apple Development}" "${@}"
 }
 
